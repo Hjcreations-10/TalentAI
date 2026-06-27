@@ -1,0 +1,6 @@
+{
+  "name": "TalentIQ AI – Intelligent Candidate Discovery",
+  "description": "Enterprise-grade recruiting platform featuring semantic resume parsing, deep job understanding, FAISS vector space matching, and explainable AI summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
